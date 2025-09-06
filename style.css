@@ -1,0 +1,156 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+    font-family: Poppins;
+}
+
+body{
+    background-color: #000;
+    color:#fff;
+    padding:40px 80px;
+    font-weight: lighter;
+}
+.head{
+    font-weight: 400;
+    font-size: 32px;
+}
+
+.input-section{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+.input-fields{
+    width: 100%;
+    margin:20px 0px;
+}
+
+.input-fields input{
+    padding:10px 20px;
+    background: #000;
+    border :1px solid gray;
+    margin:20px 0;
+    width: 80%;
+    border-radius: 5px;
+    color:white;
+}
+
+.btn{
+    padding:10px 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border:none;
+}
+.btn:hover{
+    background-color: #fcfcfc;
+}
+.employee-list{
+    margin:20px 0px;
+    font-size: 22px;
+}
+.employee-list span{
+    font-weight: bold;
+    color:gray;
+    font-size: 22px;
+}
+.message{
+    margin:15px 0px;
+}
+.message.success{
+    color:rgba(46, 209, 46, 1);
+}
+.message.error{
+    color:rgba(218, 30, 30, 1);
+}
+.employee-card{
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap:20px;
+    
+}
+
+#employee-final-list p{
+    display: flex;
+    justify-content: flex-start;
+    border:1px solid white;
+    padding:15px 10px;
+    flex-wrap: wrap;
+    border-radius: 10px;
+    
+    gap:20px;
+}
+
+#employee-final-list div p b{
+    font-weight: bold;
+    color:gray;
+    margin-right:0;
+}
+#employee-final-list button{
+    padding:15px 20px;
+    border:none;
+    margin-top: 10px;
+    border-radius:30px;
+    margin-bottom: 10px;
+    
+    font-weight: bold;
+}
+#employee-final-list button:hover{
+    background-color: red;
+    border:none;
+    color:white;
+    cursor: pointer;
+}
+
+@media (max-width:768px){
+    body{
+        padding:20px 30px;
+    }
+    .input-section{
+        grid-template-columns: 1fr;
+    }
+    .input-fields input{
+        width: 100%;
+    }
+    .input-fields{
+    width: 100%;
+    margin:10px 0px;
+    }
+    
+   
+   
+}
+
+@media (max-width:480px) {
+    body{
+        padding:20px 20px;
+    }
+    .input-fields{
+    width: 100%;
+    margin:10px 0px;
+    }   
+    .employee-card {
+        flex-direction: column;
+        gap: 10px;
+        align-items: stretch;
+    }
+    
+    #employee-final-list p {
+        width: 100%;
+        margin-bottom: 10px;
+        
+        font-size: 14px;
+    }
+    
+    #employee-final-list div p b {
+        margin-left: 10px;
+    }
+    
+    #employee-final-list button {
+        width: 100%;
+        max-width: 200px;
+        padding: 12px 20px;
+        margin-top: 5px;
+        font-size: 14px;
+    }
+}

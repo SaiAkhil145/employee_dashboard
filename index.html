@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <h2 class="head">New Employees</h2>
+    <div class="input-section">
+        <div class="input-fields">
+            <p>Enter Name</p>
+            <input type="text" id="name" placeholder="Enter Name">
+        </div>
+        <div class="input-fields">
+            <p>Enter Profession</p>
+            <input type="text" id="profession" placeholder="Enter Profession">
+        </div>
+        <div class="input-fields">
+            <p>Enter Age</p>
+            <input type="age" id="age" placeholder="Enter Age">
+        </div>
+          
+    </div>
+    <button onclick="addEmployee()" class="btn">Add User</button>
+    <p id="message" class="message"></p>
+
+    <p class="employee-list">You have <span id="count">0</span> Employees </p>
+    <div id="employee-final-list"></div>
+</body>
+<script src="script.js"></script>
+</html>
